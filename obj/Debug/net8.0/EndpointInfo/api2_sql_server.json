@@ -1,0 +1,9 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "api2_sql_server",
+    "version": "1.0"
+  },
+  "paths": { },
+  "components": { }
+}
