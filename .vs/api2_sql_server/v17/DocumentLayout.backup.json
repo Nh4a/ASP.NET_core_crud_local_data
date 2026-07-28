@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\helpers\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:helpers\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\dto\\request\\productrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:dto\\request\\productrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,12 +27,12 @@
       "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\net_core_crude_product_entity_framwork_core.git||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:net_core_crude_product_entity_framwork_core.git||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|f:\\c# - programming\\asp .net core\\api2_sql_server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{64D64A77-5F6A-40C8-9B25-88129C37E75F}|api2_sql_server.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +46,58 @@
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Image.cs",
+              "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\Helpers\\Image.cs",
+              "RelativeDocumentMoniker": "Helpers\\Image.cs",
+              "ToolTip": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\Helpers\\Image.cs",
+              "RelativeToolTip": "Helpers\\Image.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-28T15:31:14.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "ProductRequest.cs",
+              "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\dto\\request\\ProductRequest.cs",
+              "RelativeDocumentMoniker": "dto\\request\\ProductRequest.cs",
+              "ToolTip": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\dto\\request\\ProductRequest.cs",
+              "RelativeToolTip": "dto\\request\\ProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T08:14:14.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NET_core_crude_product_entity_framwork_core.git",
+              "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\NET_core_crude_product_entity_framwork_core.git",
+              "RelativeDocumentMoniker": "NET_core_crude_product_entity_framwork_core.git",
+              "ToolTip": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\NET_core_crude_product_entity_framwork_core.git",
+              "RelativeToolTip": "NET_core_crude_product_entity_framwork_core.git",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-24T07:54:34.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\Controllers\\ProductController.cs*",
+              "RelativeToolTip": "Controllers\\ProductController.cs*",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwE4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T07:13:31.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
@@ -38,8 +105,7 @@
               "RelativeToolTip": "appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-24T06:45:50.449Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T06:45:50.449Z"
             },
             {
               "$type": "Document",
@@ -49,14 +115,13 @@
               "RelativeDocumentMoniker": "models\\Product.cs",
               "ToolTip": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\models\\Product.cs",
               "RelativeToolTip": "models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T03:30:27.14Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T03:30:27.14Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -64,21 +129,19 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-24T03:20:43.928Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T03:20:43.928Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "F:\\C# - programming\\ASP .NET core\\api2_sql_server\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T02:47:42.999Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T02:47:42.999Z"
             }
           ]
         }

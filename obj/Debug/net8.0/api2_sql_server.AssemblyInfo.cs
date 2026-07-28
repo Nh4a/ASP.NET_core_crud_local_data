@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("api2_sql_server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43d96c98bb4ffc85e802e2bc9d5094e2dd125ef1")]
 [assembly: System.Reflection.AssemblyProductAttribute("api2_sql_server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("api2_sql_server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
